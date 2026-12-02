@@ -116,17 +116,18 @@
 
 ## 客户端下载与全平台支持
 
-> [!NOTE]
-> **⏳ 客户端正在准备发布中**  
-> 发布就绪后，各平台单文件客户端及完整性校验文件 `SHA256SUMS.txt` 将直接上架至本仓库 [`release/`](release/README.md) 目录与 **GitHub Releases**。
+> [!TIP]
+> **🚀 v9.0.0 正式版全平台客户端已发布！**  
+> 点击前往 **[Releases v9.0.0 下载页面](https://github.com/ashurahen123/ashura-apk-unity/releases/tag/v9.0.0)** 获取对应系统的单文件绿色客户端，下载后可对照 [`release/SHA256SUMS.txt`](release/SHA256SUMS.txt) 校验文件完整性。
 
 ### 多平台版本矩阵（均免安装、免预装运行库）
 
-| 适用系统 | 客户端文件 | 特点说明 |
+| 适用系统 | 客户端下载 | 特点说明 |
 | :--- | :--- | :--- |
-| **Windows 10 / Windows 11 (64 位)** | `ashura-apk-unity-win10-11-x64.exe` | 原生无边框极光桌面窗口；若旧版 Win10 缺少 WebView2 会**自动无缝切换本地独立窗口模式**，零报错开箱即用 |
-| **Windows 7 SP1 / 8 / 10 / 11 (64 位通用版)** | `ashura-apk-unity-win7-x64.exe` | **专为 Win7 及精简系统深度兼容**（~32 MB），零 WebView2 依赖、零 .NET 预装需求，自动以独立极光窗口或默认浏览器打开 |
-| **Linux (64 位 · Ubuntu / Debian / Arch / Fedora / CentOS / WSL)** | `ashura-apk-unity-linux-x64` | 原生 64 位 ELF 单文件（~38 MB），`chmod +x` 后直接运行；自动拉起桌面窗口，亦支持 `--no-browser` 无头 / SSH 端口转发模式 |
+| **Windows 10 / Windows 11 (64 位)** | [`ashura-apk-unity-win10-11-x64.exe`](https://github.com/ashurahen123/ashura-apk-unity/releases/download/v9.0.0/ashura-apk-unity-win10-11-x64.exe) | 原生无边框极光桌面窗口；若旧版 Win10 缺少 WebView2 会**自动无缝切换本地独立窗口模式**，零报错开箱即用 |
+| **Windows 7 SP1 / 8 / 10 / 11 (64 位通用版)** | [`ashura-apk-unity-win7-x64.exe`](https://github.com/ashurahen123/ashura-apk-unity/releases/download/v9.0.0/ashura-apk-unity-win7-x64.exe) | **专为 Win7 及精简系统深度兼容**（~32 MB），零 WebView2 依赖、零 .NET 预装需求，自动以独立极光窗口或默认浏览器打开 |
+| **Linux (64 位 · Ubuntu / Debian / Arch / Fedora / CentOS / WSL)** | [`ashura-apk-unity-linux-x64`](https://github.com/ashurahen123/ashura-apk-unity/releases/download/v9.0.0/ashura-apk-unity-linux-x64) | 原生 64 位 ELF 单文件（~38 MB），`chmod +x` 后直接运行；自动拉起桌面窗口，亦支持 `--no-browser` 无头 / SSH 端口转发模式 |
+| **SHA-256 哈希校验清单** | [`SHA256SUMS.txt`](https://github.com/ashurahen123/ashura-apk-unity/releases/download/v9.0.0/SHA256SUMS.txt) | 校验各平台客户端完整性 |
 
 ### 支持输入格式
 - `.apk` · `.apks` · `.xapk`（兼容 **Unity 2021 / 2022 / 6000**，IL2CPP Metadata v27–v39，ARM64 / x64）
