@@ -16,7 +16,7 @@
   <rect x="26" y="26" width="252" height="148" rx="14" fill="#101836" stroke="#38e8ff" stroke-opacity="0.35" stroke-width="1.2"/>
   <rect x="44" y="42" width="44" height="22" rx="11" fill="#38e8ff" fill-opacity="0.16"/>
   <text x="66" y="57" text-anchor="middle" fill="#38e8ff" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">STEP 1</text>
-  <text x="44" y="90" fill="#eef3ff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="18" font-weight="700">拖入游戏安装包</text>
+  <text x="44" y="90" fill="#eef3ff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="18" font-weight="700">拖入安装包文件</text>
   <text x="44" y="118" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">支持 .apk / .apks / .xapk</text>
   <text x="44" y="140" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">4MB 自动分片 · 大包稳定直传</text>
 
@@ -38,8 +38,8 @@
   <rect x="622" y="26" width="252" height="148" rx="14" fill="#101836" stroke="#ec4899" stroke-opacity="0.35" stroke-width="1.2"/>
   <rect x="640" y="42" width="44" height="22" rx="11" fill="#ec4899" fill-opacity="0.18"/>
   <text x="662" y="57" text-anchor="middle" fill="#f9a8d4" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">STEP 3</text>
-  <text x="640" y="90" fill="#eef3ff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="18" font-weight="700">玩法库 + 双管线重构</text>
-  <text x="640" y="118" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">保留全部玩法/动画/联机库</text>
+  <text x="640" y="90" fill="#eef3ff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="18" font-weight="700">功能库 + 双管线重构</text>
+  <text x="640" y="118" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">保留全部核心动画/镜头/联机库</text>
   <text x="640" y="140" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">URP + Built-in 实时光影 Shader</text>
 
   <!-- Arrow 3 -->
@@ -50,6 +50,6 @@
   <rect x="938" y="42" width="44" height="22" rx="11" fill="#34d399" fill-opacity="0.16"/>
   <text x="960" y="57" text-anchor="middle" fill="#34d399" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">STEP 4</text>
   <text x="938" y="90" fill="#eef3ff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="18" font-weight="700">下载离线完整工程</text>
-  <text x="938" y="118" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">纯净独立 ZIP · 自动剥离广告 SDK</text>
+  <text x="938" y="118" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">纯净独立 ZIP · 自动剥离冗余 SDK</text>
   <text x="938" y="140" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">解压即用 Unity Hub 断网秒开</text>
 </svg>

@@ -55,28 +55,28 @@
   <text x="87" y="95" text-anchor="middle" fill="#050814" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="38" font-weight="900">A</text>
 
   <!-- Version / Edition pill -->
-  <rect x="142" y="46" width="236" height="26" rx="13" fill="#38e8ff" fill-opacity="0.12" stroke="#38e8ff" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="142" y="46" width="246" height="26" rx="13" fill="#38e8ff" fill-opacity="0.12" stroke="#38e8ff" stroke-opacity="0.45" stroke-width="1"/>
   <circle cx="158" cy="59" r="4" fill="#34d399"/>
-  <text x="170" y="63" fill="#7eeeff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.6">v9 ENGINE · 商业级深度工程还原</text>
+  <text x="170" y="63" fill="#7eeeff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.6">v9 ENGINE · 全栈 IL2CPP 工程重建</text>
 
   <!-- Main title -->
   <text x="140" y="120" fill="url(#titleGrad)" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="44" font-weight="800" letter-spacing="0.5">Ashura APK → Unity</text>
 
   <!-- Subtitle -->
-  <text x="54" y="168" fill="#cbd5f5" font-family="Segoe UI, Microsoft YaHei UI, PingFang SC, sans-serif" font-size="19" font-weight="500">拖入商业手游 .apk / .apks / .xapk，一键还原可离线直接打开的完整 Unity 工程</text>
-  <text x="54" y="198" fill="#8b97bd" font-family="Segoe UI, Microsoft YaHei UI, PingFang SC, sans-serif" font-size="14.5">零空桩填充 · 零逻辑删减 · 完整保留玩法第三方库 · URP + Built-in 双管线可渲染 Shader · 100% 离线纯净</text>
+  <text x="54" y="168" fill="#cbd5f5" font-family="Segoe UI, Microsoft YaHei UI, PingFang SC, sans-serif" font-size="19" font-weight="500">拖入 Unity IL2CPP 安装包（.apk / .apks / .xapk），一键重建离线可打开的完整 Unity 工程</text>
+  <text x="54" y="198" fill="#8b97bd" font-family="Segoe UI, Microsoft YaHei UI, PingFang SC, sans-serif" font-size="14.5">零空桩填充 · 零逻辑删减 · 完整保留常用功能组件库 · URP + Built-in 双管线可渲染 Shader · 100% 离线纯净</text>
 
   <!-- 4 Verified Metric Cards -->
   <!-- Card 1 -->
   <rect x="54" y="226" width="262" height="72" rx="14" fill="#0f1733" fill-opacity="0.88" stroke="#38e8ff" stroke-opacity="0.28" stroke-width="1"/>
   <text x="72" y="258" fill="#38e8ff" font-family="Segoe UI, sans-serif" font-size="24" font-weight="800">97.72%</text>
   <text x="172" y="256" fill="#34d399" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="700">0 空桩 · 0 类错</text>
-  <text x="72" y="282" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="12.5">核心业务 STRICT 严格重编译率</text>
+  <text x="72" y="282" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="12.5">核心程序集 STRICT 严格重编译率</text>
 
   <!-- Card 2 -->
   <rect x="332" y="226" width="268" height="72" rx="14" fill="#0f1733" fill-opacity="0.88" stroke="#8b5cf6" stroke-opacity="0.32" stroke-width="1"/>
   <text x="350" y="258" fill="#c4b5fd" font-family="Segoe UI, sans-serif" font-size="24" font-weight="800">91.4%–94.3%</text>
-  <text x="350" y="282" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="12.5">六大玩法库 + Mirror 生态完整还原</text>
+  <text x="350" y="282" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="12.5">常用第三方功能库 + Mirror 完整还原</text>
 
   <!-- Card 3 -->
   <rect x="616" y="226" width="260" height="72" rx="14" fill="#0f1733" fill-opacity="0.88" stroke="#34d399" stroke-opacity="0.28" stroke-width="1"/>
