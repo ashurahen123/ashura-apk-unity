@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" fill="none">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b1a"/>
+      <stop offset="100%" stop-color="#0d142c"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38e8ff"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="200" rx="18" fill="url(#pbg)" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
+
+  <!-- Step 1 -->
+  <rect x="26" y="26" width="252" height="148" rx="14" fill="#101836" stroke="#38e8ff" stroke-opacity="0.35" stroke-width="1.2"/>
+  <rect x="44" y="42" width="44" height="22" rx="11" fill="#38e8ff" fill-opacity="0.16"/>
+  <text x="66" y="57" text-anchor="middle" fill="#38e8ff" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">STEP 1</text>
+  <text x="44" y="90" fill="#eef3ff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="18" font-weight="700">拖入游戏安装包</text>
+  <text x="44" y="118" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">支持 .apk / .apks / .xapk</text>
+  <text x="44" y="140" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">4MB 自动分片 · 大包稳定直传</text>
+
+  <!-- Arrow 1 -->
+  <path d="M288 100 L314 100 M307 93 L315 100 L307 107" stroke="url(#arrowGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <rect x="324" y="26" width="252" height="148" rx="14" fill="#101836" stroke="#8b5cf6" stroke-opacity="0.38" stroke-width="1.2"/>
+  <rect x="342" y="42" width="44" height="22" rx="11" fill="#8b5cf6" fill-opacity="0.2"/>
+  <text x="364" y="57" text-anchor="middle" fill="#c4b5fd" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">STEP 2</text>
+  <text x="342" y="90" fill="#eef3ff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="18" font-weight="700">IL2CPP 深度语义还原</text>
+  <text x="342" y="118" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">ARM64 / x64 机器码真实逻辑还原</text>
+  <text x="342" y="140" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">兼容 Unity 2021 / 2022 / 6000</text>
+
+  <!-- Arrow 2 -->
+  <path d="M586 100 L612 100 M605 93 L613 100 L605 107" stroke="url(#arrowGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <rect x="622" y="26" width="252" height="148" rx="14" fill="#101836" stroke="#ec4899" stroke-opacity="0.35" stroke-width="1.2"/>
+  <rect x="640" y="42" width="44" height="22" rx="11" fill="#ec4899" fill-opacity="0.18"/>
+  <text x="662" y="57" text-anchor="middle" fill="#f9a8d4" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">STEP 3</text>
+  <text x="640" y="90" fill="#eef3ff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="18" font-weight="700">玩法库 + 双管线重构</text>
+  <text x="640" y="118" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">保留全部玩法/动画/联机库</text>
+  <text x="640" y="140" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">URP + Built-in 实时光影 Shader</text>
+
+  <!-- Arrow 3 -->
+  <path d="M884 100 L910 100 M903 93 L911 100 L903 107" stroke="url(#arrowGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <rect x="920" y="26" width="254" height="148" rx="14" fill="#101836" stroke="#34d399" stroke-opacity="0.38" stroke-width="1.2"/>
+  <rect x="938" y="42" width="44" height="22" rx="11" fill="#34d399" fill-opacity="0.16"/>
+  <text x="960" y="57" text-anchor="middle" fill="#34d399" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">STEP 4</text>
+  <text x="938" y="90" fill="#eef3ff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="18" font-weight="700">下载离线完整工程</text>
+  <text x="938" y="118" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">纯净独立 ZIP · 自动剥离广告 SDK</text>
+  <text x="938" y="140" fill="#9fb0db" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">解压即用 Unity Hub 断网秒开</text>
+</svg>
