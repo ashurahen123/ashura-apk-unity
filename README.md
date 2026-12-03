@@ -3,6 +3,14 @@
 </p>
 
 <p align="center">
+  <strong>简体中文</strong> &nbsp;|&nbsp; <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  <em>Cross-platform Unity IL2CPP project reconstruction client for Windows 7 / 10 / 11 &amp; Linux — 97.72% STRICT core recompilation (0 stubs), full preservation of runtime libraries (Cinemachine, UniTask, Mirror, DOTween, LeanTween, Newtonsoft.Json), and Dual-RP (URP + Built-in) HLSL shader rebuilding. <a href="README.en.md">Read full English documentation →</a></em>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Engine-v9%20Full--Stack%20Edition-38e8ff?style=for-the-badge&labelColor=0b1229" alt="Engine v9"/>
   <img src="https://img.shields.io/badge/Unity-2021%20%7C%202022%20%7C%206000-8b5cf6?style=for-the-badge&labelColor=0b1229" alt="Unity Support"/>
   <img src="https://img.shields.io/badge/IL2CPP-ARM64%20%7C%20x64%20(v27--v39)-34d399?style=for-the-badge&labelColor=0b1229" alt="IL2CPP Support"/>
