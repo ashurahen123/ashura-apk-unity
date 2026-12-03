@@ -1,3 +1,3 @@
-b8e23d6d993cf72f9bafa7860a5e2403c9c09825652f84af1dca4441fc8dfd5c  ashura-apk-unity-win10-11-x64.exe
-a6e13eea17805ed25a479968d98449d59b1c5b9954922e429907722d0fcd1518  ashura-apk-unity-win7-x64.exe
-39e31d277b98793843e454de7fdca721b17776653a90277ace11659f38cbb0ab  ashura-apk-unity-linux-x64
+84a8002db0595f8608dcdd9f3fb063e05881a948571c93a041f83ef858e4d861  ashura-apk-unity-win10-11-x64.exe
+f3135a81ea46eadb8a69dfd0c81cebbaea90448ec32b4eebc07711b99f7ce59b  ashura-apk-unity-win7-x64.exe
+dc017253a3d2703da3ddc66de4687165445bfed5e22aa1c2f4340239ccc1aabf  ashura-apk-unity-linux-x64
